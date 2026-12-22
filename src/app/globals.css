@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --app-sans: "Hind Siliguri", "Noto Sans Bengali", "Kalpurush", "Nirmala UI", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --app-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@theme inline {
+  --font-sans: var(--app-sans);
+  --font-mono: var(--app-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--app-sans);
+}
+
+::selection {
+  background: #a7f3d0;
+}
+
+/* Subtle scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a7f3d0 transparent;
+}
